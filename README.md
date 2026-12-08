@@ -1,5 +1,12 @@
 # 메이플스토리 추가옵션 기대 횟수 계산기
 
+> [!IMPORTANT]
+> 이 저장소는 [maple-calculator](https://github.com/maple-analyzer/maple-calculator)로 옮겼어요. 여기는 더 이상 고치지 않아요.
+>
+> - 웹에서 바로 쓰기: <https://maple-analyzer.github.io/maple-calculator/>
+> - 새 버전 받기: [Releases](https://github.com/maple-analyzer/maple-calculator/releases)
+> - 추가옵션 계산기 문서: [crates/chuop](https://github.com/maple-analyzer/maple-calculator/blob/main/crates/chuop/README.md)
+
 원하는 추가옵션(추옵)이 뜰 때까지 환생의 불꽃이나 추가옵션 재설정을 평균 몇 번 써야 하는지 알려 줘요.
 장비 종류와 레벨, 스탯별 환산치, 목표 환산치를 넣으면 불꽃 종류별로 계산해요.
 
